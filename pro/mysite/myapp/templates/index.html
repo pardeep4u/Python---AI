@@ -1,0 +1,17 @@
+<ul style="list-style: none; padding: 0;">
+    {% for item in item_list %}
+        <li style="border: 1px solid #ddd; padding: 10px; margin-bottom: 10px; border-radius: 8px;">
+            
+            <h3 style="margin: 0;">
+                <a href="/myapp/{{ item.id }}/" style="text-decoration: none; color: black;">
+                    {{ item.item_name }}
+                </a>
+            </h3>
+
+            <p style="margin: 5px 0;">{{ item.item_description }}</p>
+            <strong style="color: green;">₹{{ item.item_price }}</strong>
+        </li>
+    {% empty %}
+        <li>No items found</li>
+    {% endfor %}
+</ul>
